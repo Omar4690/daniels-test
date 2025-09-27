@@ -1,0 +1,345 @@
+/* creation of classes */
+:root {
+    --bg-black: #1c1c1c;
+    --time: 500ms;
+}
+
+html{
+    scroll-padding-top: 55px;
+}
+.montserrat-font {
+    font-family: "Montserrat", sans-serif;
+}
+
+.section {
+    padding: 70px 0px;
+}
+
+.poppins-font {
+    font-family: "Poppins", sans-serif;
+}
+
+.bg-black1 {
+    background-color: #1c1c1c;
+}
+
+.container {
+    padding-inline: 80px;
+}
+
+.color-gray {
+    color: #748182;
+}
+
+.t-color {
+    color: #343434;
+}
+
+.card-color {
+    background-color: #535353 !important;
+}
+
+.s-font {
+    font-size: 13px;
+}
+
+.text-nav {
+    color: #222;
+}
+
+.dotted {
+    background-image: url("../imgs/dots.png");
+}
+
+/* navbar */
+
+
+.navbar .container ul li a::before {
+    content: '';
+    width: 0;
+    height: 2px;
+    background-color: #fff;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: var(--time) width;
+}
+.navbar .container ul li a.active::before{
+    width: 100%;
+}
+
+.navbar .nav-item:hover .nav-link {
+    color: #ccc !important; 
+}
+
+.navbar .nav-item:focus.nav-link::before {
+    width: 100%;
+}
+
+.navbar.scrolled-nav {
+    
+    background-color: rgba(255, 255, 255, 0.95) !important; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+.navbar.scrolled-nav .navbar-brand,
+.navbar.scrolled-nav .nav-link {
+    color: #1c1c1c !important; 
+}
+
+.navbar.scrolled-nav .navbar-brand:hover,
+.navbar.scrolled-nav .nav-item:hover .nav-link {
+    color: #748182 !important; 
+}
+.navbar.scrolled-nav .container ul li a::before {
+    background-color: #1c1c1c; 
+}
+
+/* header */
+
+.header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../imgs/bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.header .icons i {
+    width: 35px;
+    height: 35px;
+    background-color: rgba(0, 0, 0, 0.65);
+
+}
+
+/* about section */
+.progress-bar {
+    background-color: var(--bg-black);
+}
+
+.progress {
+    background-color: #f7f7f7;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+    height: 25px;
+}
+
+.about h3 {
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.about .container .buttons .btn1 {
+    transition: var(--time) background-color, var(--time) color;
+}
+
+.about .container .buttons .btn1:hover {
+    background-color: #f7f7f7;
+    color: #1c1c1c !important;
+}
+
+.about .container .buttons .btn2 {
+    transition: var(--time) background-color, var(--time) color;
+}
+
+.about .container .buttons .btn2:hover {
+    background-color: #1c1c1c !important;
+    color: white !important;
+}
+
+.services .container .card {
+    box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.2)
+}
+
+.bg-img{
+    right: 20px;
+    left: -40px;
+    top: 119px;
+    bottom: -15px;
+    width: 355px;
+}
+
+
+/* services section */
+.services .container .card i {
+    border: 1px solid white;
+    width: 65px;
+    height: 55px;
+    border-radius: 50%;
+    transition: var(--time) background-color, var(--time) color;
+}
+
+.services .container .card:hover i {
+    background-color: #1c1c1c;
+    color: #f7f7f7 !important;
+}
+
+/* portfolio section */
+
+.nav-pills .nav-link.active {
+    background-color: #fff;
+    color: #1c1c1c;
+}
+
+
+.nav-pills .nav-link::before {
+    content: "";
+    width: 0;
+    height: 2px;
+    background: #111;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: var(--time) width;
+}
+
+.nav-pills .nav-link.active::before {
+    width: 100%;
+}
+
+.nav-link:focus,
+.nav-link:hover {
+    color: #222 !important;
+}
+
+.portfolio .container .inner .layer {
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    background: rgba(255, 255, 255, 0.95);
+    opacity: 0;
+    z-index: 2;
+    transform: translateY(10px);
+    transition: var(--time) opacity, var(--time) transform;
+}
+
+.portfolio .container .inner:hover .layer {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.portfolio .container .inner .layer .icon i {
+    width: 25px;
+    height: 27px;
+    transition: var(--time) color, var(--time) background-color;
+    background-color: black;
+    color: #fff;
+}
+
+.portfolio .container .inner .layer .icon i:hover {
+    background-color: #fff;
+    color: black;
+}
+
+/* testimonials section */
+
+.testimonials .container .carousel .carousel-inner .carousel-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+}
+
+.carousel-indicators .active {
+    opacity: 1;
+    background-color: #869791 !important;  
+}
+
+.carousel-indicators :not(.active){
+    background-color: #111 !important;
+}
+
+.carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    
+}
+
+.carousel-indicators [data-bs-target]:hover{
+    background-color:#869791 !important;
+    opacity: 1;
+}
+
+/* team section */
+
+.content {
+    background-color: #111;
+    padding-inline: 0px;
+    /* border: #fff; */
+    position: relative;
+    overflow: hidden;
+}
+
+
+.team .container .content .layer1 {
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    background: rgba(255, 255, 255, 0.95);
+    opacity: 0;
+    z-index: 3;
+    transform: scale(0.5) rotateY(180deg);
+    transition: var(--time) opacity, var(--time) transform;
+
+}
+
+.team .container .content:hover .layer1 {
+    opacity: 1;
+    transform: scale(1) rotateY(0deg);
+
+}
+
+.team .container .content .layer1 i {
+    width: 40px;
+    height: 40px;
+    background-color: #111;
+    transition: var(--time) color, var(--time) background-color;
+}
+
+.team .container .content .layer1 i:hover {
+    background-color: #fff;
+    color: black !important;
+}
+
+.team .container .content img {
+    transition: var(--time) transform;
+    transform: scale(1);
+}
+
+.team .container .content img:hover {
+    transform: scale(1.1) translateY(-1%); 
+}
+
+/* contact section */
+
+.contact .container input , .contact .container textarea {
+    border-color:white ;
+}
+.contact .container input:focus ,
+.contact .container textarea:focus{
+    border-color: white;
+    outline: 0;
+    box-shadow: 0 0 0 0 white !important;
+}
+
+.contact .container .inner i{
+    width: 60px;
+    height: 60px;
+    transition: var(--time) color , var(--time) background-color;
+}
+
+.contact .container .inner:hover i{
+    background-color: black;
+    color: white;
+}
+
+.contact .container button{
+    background-color: black;
+    transition: var(--time) color , var(--time) background-color;
+}
+
+.contact .container button:hover{
+    background-color: white;
+    color: black !important;
+}
